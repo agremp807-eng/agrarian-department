@@ -1,0 +1,2 @@
+export const SYSTEM_RELEASE_VERSION = '2026.11.27.02';
+export const SYSTEM_SCHEMA_VERSION = 3;
